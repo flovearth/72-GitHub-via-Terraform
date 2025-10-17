@@ -382,7 +382,6 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.TF_VAR_github_token }}
         TF_VAR_github_organization: ${{ secrets.GITHUB_ORGANIZATION }}
-```
         TF_VAR_github_organization: ${{ secrets.GITHUB_ORGANIZATION }}
 ```
 
